@@ -1,0 +1,49 @@
+
+function mostrar(opcion) {
+
+    let contenido = document.getElementById("contenido");
+
+    switch (opcion) {
+        case 1:
+            contenido.textContent = "Bienvenido al inicio";
+            break;
+
+        case 2:
+            contenido.textContent = "Nuestros productos";
+            break;
+
+        case 3:
+            contenido.textContent = "Contáctanos";
+            break;
+
+        default:
+            contenido.textContent = "Opción inválida";
+    }
+}
+
+switch (dsd) {
+    case 1:
+        sdf
+}
+
+
+function fizzBuzz(numero) {
+    switch (true) {
+        case numero % 15 === 0:
+            console.log("fizzbuzz");
+            break;
+
+        case numero % 3 === 0:
+            console.log("fizz");
+            break;
+
+        case numero % 5 === 0:
+            console.log("buzz");
+            break;
+
+        default:
+            console.log(numero);
+    }
+}
+
+fizzBuzz(15);
