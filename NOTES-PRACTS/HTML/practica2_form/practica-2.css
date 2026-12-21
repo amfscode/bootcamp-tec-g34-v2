@@ -1,0 +1,97 @@
+body {
+    font-family: "Karla", sans-serif;
+    background-color: rgb(204, 201, 245);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.sp1 {
+    font-size: 1.8rem;
+    color: blueviolet;
+    /* font-family: Arial,; */
+}
+
+main {
+    font-size: 1rem;
+    width: 500px;
+    background-color: aliceblue;
+    box-sizing: border-box;
+    padding: 2rem;
+    border-radius: 1rem;
+    color: rgb(11, 177, 122);
+}
+
+input:focus {
+    /* border-color: 2px blueviolet; */
+    outline: 2px blueviolet;
+}
+
+
+.grupo-nombre-apellido-div-2box {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+
+}
+
+input[type=text],
+input[type=email],
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6rem;
+    border-radius: 0.4rem;
+    border: 2px solid rgb(210, 183, 236);
+    margin-top: 6px;
+    resize: none;
+    color: rgb(65, 24, 185);
+
+}
+
+textarea {
+    min-height: 10rem;
+    outline: 2px blueviolet;
+}
+
+form {
+    margin-top: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.div_tipo-de-consulta {
+    margin-top: 5px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    color: blueviolet;
+}
+
+.div_tipo-de-consulta label {
+    background-color: rgb(242, 238, 253);
+    border: 2px solid rgb(210, 183, 236);
+    box-sizing: border-box;
+    padding: 0.6rem;
+    border-radius: 0.4rem;
+}
+
+input[type=submit] {
+    font: inherit;
+    /* font-weight: bold ; */
+    color: white;
+    background-color: rgb(139, 74, 199);
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6rem;
+    border-radius: 0.4rem;
+    border: none;
+}
+
+.checkbox {
+    font-size: 15px;
+}
