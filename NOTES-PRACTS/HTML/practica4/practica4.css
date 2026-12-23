@@ -1,7 +1,7 @@
 :root {
   --green: hsl(103, 46%, 48%);
   --green-dark: hsl(158, 42%, 18%);
-  --cream: hsl(30, 38%, 92%);
+  --mingreen: hsl(134, 27%, 85%);
   --blue-dark: hsl(212, 21%, 14%);
   --gray: hsl(228, 12%, 48%);
   --white: #fff;}
@@ -15,7 +15,7 @@
 body{
     min-height: 100vh;
     font-family: "Montserrat", sans-serif;
-    background-color: antiquewhite;
+    background-color: var(--mingreen------------------------------------------------------  ) ;
     display: flex;
     justify-content: center;
     align-items: center;
